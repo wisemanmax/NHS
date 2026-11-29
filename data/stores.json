@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T10:21:47.388Z",
+  "generatedAt": "2026-11-29T10:22:45.492Z",
   "source": "OpenStreetMap via the Overpass API",
   "license": "ODbL 1.0, © OpenStreetMap contributors",
-  "osmDataAsOf": "2026-11-28T10:20:36Z",
+  "osmDataAsOf": "2026-11-29T10:21:05Z",
   "counts": {
     "soho": 244,
     "les": 48,
