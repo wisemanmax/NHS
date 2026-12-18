@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T10:22:10.564Z",
+  "generatedAt": "2026-12-18T10:22:06.003Z",
   "source": "OpenStreetMap via the Overpass API",
   "license": "ODbL 1.0, © OpenStreetMap contributors",
-  "osmDataAsOf": "2026-12-17T10:20:19Z",
+  "osmDataAsOf": "2026-12-18T10:20:50Z",
   "counts": {
     "soho": 248,
     "les": 48,
-    "westvillage": 29,
+    "westvillage": 28,
     "flatiron": 66,
     "herald": 46,
     "fifthave": 115,
@@ -573,7 +573,6 @@
     {"id":"n5919800236","name":"A.P.C. Surplus","lat":40.73517,"lon":-74.00516,"shop":"clothes","addr":"92 Perry Street","hours":"Mo-Sa 11:00-19:00; Su 12:00-18:00","phone":"+1 646-371-9292","web":"https://www.apc-us.com/","clothes":"women;men;denim","area":"westvillage"},
     {"id":"n5712305351","name":"Acne Studios","lat":40.73859,"lon":-74.00338,"shop":"clothes","addr":"54-60 8th Avenue","hours":"Mo-Sa 11:00-19:00; Su 11:00-18:00","phone":"+1 212-633-0002","web":"https://www.acnestudios.com/us/en/stores/horatio-street","clothes":"women;men","area":"westvillage"},
     {"id":"n5141324022","name":"AllSaints","lat":40.74076,"lon":-74.00673,"shop":"clothes","brand":"AllSaints","wd":"Q4728473","area":"westvillage"},
-    {"id":"n2569069181","name":"Arc'teryx","lat":40.73477,"lon":-74.00468,"shop":"clothes","brand":"Arc'teryx","wd":"Q3271455","addr":"367 Bleecker Street","hours":"Mo-Sa 11:00-19:00; Su 12:00-18:00","phone":"+1-646-368-1171","web":"https://stores.arcteryx.com/shop/bleecker-str","clothes":"men;women","area":"westvillage"},
     {"id":"n10031758031","name":"ASICS","lat":40.74128,"lon":-74.00662,"shop":"shoes","brand":"ASICS","wd":"Q327247","addr":"420 West 14th Street","hours":"Mo-Fr 10:00-19:00; Su 11:00-18:00","phone":"+1 212-691-1410","web":"https://www.asics.com","area":"westvillage"},
     {"id":"n2562463946","name":"Bandit","lat":40.73329,"lon":-74.0043,"shop":"clothes","addr":"328 Bleecker Street","hours":"Mo-Sa 08:00-19:00, Su 08:00-18:00","clothes":"sports","area":"westvillage"},
     {"id":"n11200820855","name":"Belstaff","lat":40.73926,"lon":-74.00734,"shop":"boutique","addr":"62 Gansevoort Street","hours":"Mo-Fr 11:00-19:00; Sa 10:00-19:00; Su 11:00-18:00","phone":"+1 917-410-7079","web":"https://www.belstaff.com/us/customer-service/our-stores","area":"westvillage"},
