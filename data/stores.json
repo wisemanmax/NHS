@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T10:22:06.003Z",
+  "generatedAt": "2026-12-20T10:22:38.531Z",
   "source": "OpenStreetMap via the Overpass API",
   "license": "ODbL 1.0, © OpenStreetMap contributors",
-  "osmDataAsOf": "2026-12-18T10:20:50Z",
+  "osmDataAsOf": "2026-12-20T10:20:35Z",
   "counts": {
     "soho": 248,
     "les": 48,
-    "westvillage": 28,
+    "westvillage": 27,
     "flatiron": 66,
     "herald": 46,
     "fifthave": 115,
@@ -594,7 +594,6 @@
     {"id":"n4044849076","name":"Odin","lat":40.73821,"lon":-74.00191,"shop":"clothes","addr":"106 Greenwich Avenue","area":"westvillage"},
     {"id":"n6181796940","name":"Rag & Bone","lat":40.74093,"lon":-74.00706,"shop":"clothes","addr":"425 West 13th Street","hours":"Mo-Sa 11:00-20:00; Su 11:00-19:00","area":"westvillage"},
     {"id":"n4045561179","name":"Saturdays","lat":40.73583,"lon":-74.00189,"shop":"clothes","addr":"17 Perry Street","hours":"10:00-19:00 open \"Store\" || Mo-Fr 08:00-16:00; Sa, Su 10:00-16:00 open \"Cafe\"","phone":"+1 347-246-5830","web":"https://www.saturdaysnyc.com/store/west-village/","area":"westvillage"},
-    {"id":"n6064033061","name":"Slightly Alabama","lat":40.73408,"lon":-74.00474,"shop":"leather","addr":"350 Bleecker Street","web":"https://slightlyalabama.com","area":"westvillage"},
     {"id":"n2569069174","name":"Tombolo","lat":40.73419,"lon":-74.00452,"shop":"clothes","addr":"353 Bleecker Street","area":"westvillage"},
     {"id":"n3579507084","name":"Vans","lat":40.74098,"lon":-74.00727,"shop":"shoes","brand":"Vans","wd":"Q1135366","area":"westvillage"},
     {"id":"n6053007385","name":"10 Ft Single by Stella Dallas","lat":40.71453,"lon":-73.95414,"shop":"clothes","addr":"285 North 6th Street","phone":"+1-718-486-9487","area":"williamsburg"},
